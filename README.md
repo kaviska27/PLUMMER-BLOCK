@@ -1,6 +1,4 @@
 # PLUMMER-BLOCK
-# PLUMMER BLOCK ASSEMBLY
-
 ## 1. AIM
 To assemble the given Plummer block components and study their construction and working principle.
 
