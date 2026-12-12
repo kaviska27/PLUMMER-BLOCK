@@ -2,6 +2,10 @@
 ## 1. AIM
 To assemble the given Plummer block components and study their construction and working principle.
 
+NAME : KAVISKA B 
+
+REG NO.: 212224250008
+
 ## 2. APPARATUS REQUIRED
 1. Plummer block components.
 2. Spanner.
